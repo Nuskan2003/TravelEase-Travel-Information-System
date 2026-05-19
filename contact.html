@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact_about.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TravelEase</div>
+        <nav class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="admin.html" id="dashboardLink" style="display: none;">Dashboard</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="myplan.html" id="planLink" style="display: none;">My Plan</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+            <div id="profileMenu">
+                <button id="profileBtn">My Profile &#9662</button>
+                <div id="profileOptions">
+                    <a href="profile.html">View Profile</a>
+                    <a href="#" onclick="logout()">Logout</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-wrapper"> 
+    
+        <h1>Contact Us</h1>
+
+        <div class="contact-wrapper">
+            <!-- Contact Info -->
+             <div class="page-card">
+                <h2>Get in Touch</h2>
+                <p>Email: support@travelease.com</p>
+                <p>Phone: +94 71 123 4567</p>
+                <p>Address: Galle, Sri Lanka</p>
+            </div>
+
+            <!-- Contact Form -->
+             <div class="page-card">
+                <h2>Send a Message</h2>
+
+                <form action="send_message.php" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+
+                    <button type="submit">Send</button>
+                </form>
+             </div>
+        </div>
+    </section>
+
+    <script src="auth.js"></script>
+    <script src="ui.js"></script>
+</body>
+</html>

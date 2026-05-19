@@ -1,0 +1,14 @@
+# ZIP files
+*.zip
+
+# PowerPoint files
+*.ppt
+*.pptx
+
+# Video files
+*.mp4
+*.mov
+*.avi
+
+# SQL files
+*.sql

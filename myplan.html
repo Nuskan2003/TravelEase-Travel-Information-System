@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Travel Plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+            <h2 class="logo">TravelEase</h2>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="admin.html" id="dashboardLink" style="display: none;">Dashboard</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="myplan.html" id="planLink" style="display: none;">My Plan</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+
+                <div id="profileMenu">
+                    <button id="profileBtn">My Profile &#9662</button>
+                    <div id="profileOptions">
+                        <a href="profile.html">View Profile</a>
+                        <a href="#" onclick="logout()">Logout</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+    <section class="page-wrapper">
+        <table id="planTable">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Place Name</th>
+                    <th>Category</th>
+                    <th>Distance from Thalapitiya (km)</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div class="browse-more">
+            <a href="destinations.html" class="browse-btn">+ Browse More Places</a>
+        </div>
+    </section>
+
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="myPlan.js"></script>
+</body>
+</html>

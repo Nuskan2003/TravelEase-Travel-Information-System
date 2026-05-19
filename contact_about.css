@@ -1,0 +1,62 @@
+/* About + Contact Pages */
+.page-wrapper{
+    padding: 50px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.page-wrapper h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1D4ED8;
+}
+
+.page-card{
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.page-card form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-wrapper{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-wrapper .page-card{
+    flex: 1;
+    min-width: 300px;
+}
+
+.page-card input, .page-card textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.page-card button{
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #00c3ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.page-card button:hover{
+    background: #009fd1;
+    transform: scale(1.03);
+}

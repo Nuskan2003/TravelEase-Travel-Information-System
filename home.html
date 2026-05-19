@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>TravelEase</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <!-- Navbar -->
+         <header>
+            <div class="logo">TravelEase</div>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="admin.html" id="dashboardLink" style="display: none;">Dashboard</a>
+                <a href="#" onclick="checkLogin()">Destinations</a>
+                <a href="myplan.html" id="planLink" style="display: none;">My Plan</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                
+                <div id="userActions">
+                    <button class="signup-btn" onclick="openRegister()">Sign Up</button>
+                    <button class="login-btn" onclick="openLogin()">Login</button>
+                </div>
+
+                <div id="profileMenu">
+                    <button id="profileBtn">My Profile &#9662</button>
+                    <div id="profileOptions">
+                        <a href="profile.html">View Profile</a>
+                        <a href="#" onclick="logout()">Logout</a>
+                    </div>
+                </div>
+            </nav>
+         </header>
+
+         <!-- Hero Section -->
+          <section class="hero">
+            <div class="overlay">
+                <h1>Welcome to <span>TravelEase</span></h1>
+                <p>Plan Your Perfect Trip</p>
+
+                <div class="buttons">
+                    <button class="btn" onclick="checkLogin()">Explore</button>
+                </div>
+            </div>
+          </section>
+
+          <!-- Search Section -->
+           <section class="search-section">
+                <h2>Where do you want to explore</h2>
+                <div class="search-box">
+                    <input type="text" placeholder="Search by Category or Activity">
+                    <button>Search</button>
+                </div>
+           </section>
+
+           <!-- Places -->
+            <section class="places">
+                <h2>Destinations</h2>
+
+                <div class="cards-wrapper">
+                    <div class="cards" id="placesContainer">
+                        <div class="card"></div>
+
+                        <div class="card"></div>
+
+                        <div class="card"></div>
+                    </div>
+
+                    <div class="see-more-container">
+                        <button class="see-more-btn" onclick="checkLogin()">See More -></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Login Modal -->
+             <div id="loginModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeLogin()">&times;</span>
+
+                    <!-- Login Form -->
+                     <div id="loginForm">
+                        <h2>Login</h2>
+                        <input type="email" id="email" placeholder="Email" autocomplete="off">
+                        <input type="password" id="password" placeholder="Password" autocomplete="new-password">
+                        <button onclick="login()">Login</button>
+                        <p class="extra-text">Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+                    </div>
+
+                    <!-- Rregistration Form -->
+                     <div id="registrationForm" style="display: none;">
+                        <h2>Register</h2>
+                        <input type="text" id="regName" placeholder="Full Name">
+                        <input type="email" id="regEmail" placeholder="Email">
+                        <input type="password" id="regPassword" placeholder="Password">
+                        <input type="password" id="regPasswordCon" placeholder="Confirm Password">
+                        <input type="number" id="regPhoneNumber" placeholder="Phone Number">
+                        <input type="text" id="regAddress" placeholder="Address">
+
+                        <button onclick="register()">Register</button>
+
+                        <p class="extra-text">Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+                     </div>
+                </div>
+             </div>
+
+        <!-- View details button -->
+         <div id="placeModal" class="place-modal">
+            <div class="place-modal-content">
+                <span class="close-btn" onclick="closePlaceModal()" style="cursor: pointer;">&times;</span>
+
+                    <div class="image-container">
+                        <button class="slider-btn left" onclick="prevImage()">&#10094</button>
+                        <img src="" alt="" id="modalImage" class="modal-main-img">
+                        <button class="slider-btn right" onclick="nextImage()">&#10095</button>
+                    </div>
+
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalShort"></p>
+                    <p id="modalFull"></p>
+
+                    <p><strong>Category:</strong><span id="modalCategory"></span></p>
+                    <p><strong>Location:</strong><span id="modalLocation"></span></p>
+                    <p><strong>Best Time:</strong><span id="modalTime"></span></p>
+                    <p><strong>Activities:</strong><span id="modalActivities"></span></p>
+                    <p><strong>Facilities:</strong><span id="modalFacilities"></span></p>
+
+            </div>
+         </div>
+
+        <script src="auth.js"></script>
+        <script src="home.js"></script>     
+        <script src="ui.js"></script>
+    </body>
+</html>

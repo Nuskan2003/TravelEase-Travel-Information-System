@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact_about.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TravelEase</div>
+        <nav class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="admin.html" id="dashboardLink" style="display: none;">Dashboard</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="myplan.html" id="planLink" style="display: none;">My Plan</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+            <div id="profileMenu">
+                <button id="profileBtn">My Profile &#9662</button>
+                <div id="profileOptions">
+                    <a href="profile.html">View Profile</a>
+                    <a href="#" onclick="logout()">Logout</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-wrapper">
+        <h1>About Us</h1>
+
+        <div class="page-card">
+            <h2>Our Mission</h2>
+            <p>We aim to provide a simple and user-friendly platform to manage and explore travel destinations effectively.</p>
+        </div>
+
+        <div class="page-card">
+            <h2>What We Do</h2>
+            <ul>
+                <li>Manage Destinations</li>
+                <li>Provide travel information</li>
+                <li>Improve user experience</li>
+                <li>Offer easy navigation system</li>
+            </ul>
+        </div>
+
+        <div class="page-card">
+            <h2>Why Choose Us?</h2>
+            <p>Our system is fast, responsive, and designed with clean UI principles to make browsing simple and enjoyable.</p>
+        </div>
+    </section>
+
+    <script src="auth.js"></script>
+    <script src="ui.js"></script>
+</body>
+</html>

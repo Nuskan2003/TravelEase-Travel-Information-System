@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <Title>TravelEase - Destinations</Title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <h2 class="logo">TravelEase</h2>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="admin.html" id="dashboardLink" style="display: none;">Dashboard</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="myplan.html" id="planLink" style="display: none;">My Plan</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+
+                <div id="userActions">
+                    <button class="signup-btn" onclick="openRegister()">Sign Up</button>
+                    <button class="login-btn" onclick="openLogin()">Login</button>
+                </div>
+
+                <div id="profileMenu">
+                    <button id="profileBtn">My Profile &#9662</button>
+                    <div id="profileOptions">
+                        <a href="profile.html">View Profile</a>
+                        <a href="#" onclick="logout()">Logout</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Login Modal -->
+             <div id="loginModal" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeLogin()">&times;</span>
+
+                    <!-- Login Form -->
+                     <div id="loginForm">
+                        <h2>Login</h2>
+                        <input type="email" id="email" placeholder="Email">
+                        <input type="password" id="password" placeholder="Password">
+                        <button onclick="login()">Login</button>
+                        <p class="extra-text">Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+                    </div>
+
+                    <!-- Rregistration Form -->
+                     <div id="registrationForm" style="display: none;">
+                        <h2>Register</h2>
+                        <input type="text" id="regName" placeholder="Full Name">
+                        <input type="email" id="regEmail" placeholder="Email">
+                        <input type="password" id="regPassword" placeholder="Password">
+                        <input type="password" id="regPasswordCon" placeholder="Confirm Password">
+                        <input type="int" id="regPhoneNumber" placeholder="Phone Number">
+                        <input type="text" id="regAddress" placeholder="Address">
+
+                        <button onclick="register()">Register</button>
+
+                        <p class="extra-text">Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+                     </div>
+                </div>
+             </div>
+
+        <section class="places">
+            <h2>Destinations</h2>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by name or Category ..."/>
+             </div>
+
+            <div class="destination-cards">
+                
+            </div>
+        </section>
+
+        <div id="placeModal" class="place-modal">
+            <div class="place-modal-content">
+                <span class="close" onclick="closePlaceModal()">&times;</span>
+
+                <h2 id="modalTitle"></h2>
+
+                <div class="modal-layout">
+                    <!-- Left Side -->
+                     <div class="modal-left">
+                        <div class="image-container">
+                            <img id="modalImage" class="modal-main-img">
+                            <button class="slider-btn left" onclick="prevImage()"><</button>
+                            <button class="slider-btn right" onclick="nextImage()">></button>
+                        </div>
+
+                        <p id="modalDesc"></p>
+                        <p><b>Category:</b> <span id="modalCategory"></span></p>
+                        <p><b>Location:</b> <span id="modalLocation"></span></p>
+                        <p><b>Best Time To Visit:</b> <span id="modalTime"></span></p>
+                        <p><b>Activities:</b> <span id="modalActivities"></span></p>
+                        <p><b>Facilities:</b> <span id="modalFacilities"></span></p>
+                    </div>
+
+                    <!-- Right Side -->
+                     <div class="modal-right">
+                        <div id="mapFrame"></div>
+
+                        <div class="modal-buttons">
+                            <button onclick="addToPlan()">Add to My Plan</button>
+                            <button onclick="openDirections()">Get Directions</button>
+                        </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="auth.js"></script>
+        <script src="ui.js"></script>
+        <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+        <script src="destinations.js"></script>
+    </body>
+</html>

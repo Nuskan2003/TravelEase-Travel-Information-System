@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Users - TravelEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TravelEase</div>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="admin.html" id="dashboardLink" style="display: none;">Dashboard</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="myplan.html" id="planLink" style="display: none;">My Plan</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                
+                <div id="userActions">
+                    <button class="signup-btn" onclick="openRegister()">Sign Up</button>
+                    <button class="login-btn" onclick="openLogin()">Login</button>
+                </div>
+
+                <div id="profileMenu">
+                    <button id="profileBtn">My Profile &#9662</button>
+                    <div id="profileOptions">
+                        <a href="profile.html">View Profile</a>
+                        <a href="#" onclick="logout()">Logout</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Users Details Table -->
+     <div class="admin-users">
+        <h3>All Users</h3>
+
+        <table id="usersTable">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Address</th>
+                    <th>Role</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+     </div>
+
+     <script src="users.js"></script>
+     <script src="auth.js"></script>
+     <script src="ui.js"></script>
+</body>
+</html>
